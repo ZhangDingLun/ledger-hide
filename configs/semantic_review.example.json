@@ -1,0 +1,10 @@
+{
+  "status": "NOT_REVIEWED",
+  "reviewer": null,
+  "evidence_reference": null,
+  "cal_sha256": null,
+  "eval_sha256": null,
+  "train_sha256": null,
+  "selection_file_sha256": null,
+  "transfer_file_sha256": null
+}

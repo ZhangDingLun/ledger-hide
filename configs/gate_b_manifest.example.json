@@ -1,0 +1,95 @@
+{
+  "gold": "outputs/finqa/dev_eval.jsonl",
+  "runs": [
+    {
+      "arm": "g5_disagreement",
+      "seed": 42,
+      "pred": "outputs/finqa/dev_eval_g5_disagreement_seed42_pred.jsonl"
+    },
+    {
+      "arm": "g5_weakness",
+      "seed": 42,
+      "pred": "outputs/finqa/dev_eval_g5_weakness_seed42_pred.jsonl"
+    },
+    {
+      "arm": "hide",
+      "seed": 42,
+      "pred": "outputs/finqa/dev_eval_hide_seed42_pred.jsonl"
+    },
+    {
+      "arm": "model_hard",
+      "seed": 42,
+      "pred": "outputs/finqa/dev_eval_model_hard_seed42_pred.jsonl"
+    },
+    {
+      "arm": "random",
+      "seed": 42,
+      "pred": "outputs/finqa/dev_eval_random_seed42_pred.jsonl"
+    },
+    {
+      "arm": "structural_hard",
+      "seed": 42,
+      "pred": "outputs/finqa/dev_eval_structural_hard_seed42_pred.jsonl"
+    },
+    {
+      "arm": "g5_disagreement",
+      "seed": 43,
+      "pred": "outputs/finqa/dev_eval_g5_disagreement_seed43_pred.jsonl"
+    },
+    {
+      "arm": "g5_weakness",
+      "seed": 43,
+      "pred": "outputs/finqa/dev_eval_g5_weakness_seed43_pred.jsonl"
+    },
+    {
+      "arm": "hide",
+      "seed": 43,
+      "pred": "outputs/finqa/dev_eval_hide_seed43_pred.jsonl"
+    },
+    {
+      "arm": "model_hard",
+      "seed": 43,
+      "pred": "outputs/finqa/dev_eval_model_hard_seed43_pred.jsonl"
+    },
+    {
+      "arm": "random",
+      "seed": 43,
+      "pred": "outputs/finqa/dev_eval_random_seed43_pred.jsonl"
+    },
+    {
+      "arm": "structural_hard",
+      "seed": 43,
+      "pred": "outputs/finqa/dev_eval_structural_hard_seed43_pred.jsonl"
+    },
+    {
+      "arm": "g5_disagreement",
+      "seed": 44,
+      "pred": "outputs/finqa/dev_eval_g5_disagreement_seed44_pred.jsonl"
+    },
+    {
+      "arm": "g5_weakness",
+      "seed": 44,
+      "pred": "outputs/finqa/dev_eval_g5_weakness_seed44_pred.jsonl"
+    },
+    {
+      "arm": "hide",
+      "seed": 44,
+      "pred": "outputs/finqa/dev_eval_hide_seed44_pred.jsonl"
+    },
+    {
+      "arm": "model_hard",
+      "seed": 44,
+      "pred": "outputs/finqa/dev_eval_model_hard_seed44_pred.jsonl"
+    },
+    {
+      "arm": "random",
+      "seed": 44,
+      "pred": "outputs/finqa/dev_eval_random_seed44_pred.jsonl"
+    },
+    {
+      "arm": "structural_hard",
+      "seed": 44,
+      "pred": "outputs/finqa/dev_eval_structural_hard_seed44_pred.jsonl"
+    }
+  ]
+}

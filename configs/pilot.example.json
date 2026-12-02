@@ -1,0 +1,49 @@
+{
+  "research_question": "Can executable program-hypothesis distinguishability improve unseen financial rule selection after LoRA?",
+  "finqa_split": {
+    "selector_train": "train",
+    "diagnostics": "dev",
+    "final_evaluation": "test_once"
+  },
+  "model": "Qwen3-0.6B, exact local path chosen by user",
+  "gpu": {
+    "min_free_gib": 12,
+    "max_utilization_percent": 20
+  },
+  "generation": {
+    "templates": 10,
+    "candidates_per_template": 60,
+    "seed": 42
+  },
+  "selection": {
+    "budget_examples": 128,
+    "seed": 42,
+    "arms": [
+      "random",
+      "model_hard",
+      "structural_hard",
+      "g5_disagreement",
+      "g5_weakness",
+      "hide"
+    ]
+  },
+  "training": {
+    "lora_rank": 8,
+    "steps": 30,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "max_length": 2048
+  },
+  "gates": {
+    "format_valid_min": 0.95,
+    "min_dev_mutant_explained_errors": 15,
+    "max_token_gap": 0.05,
+    "min_error_report_families": 3,
+    "requires_independent_semantic_review": true
+  },
+  "method_status": "METHOD_CANDIDATE_NOT_ADMITTED",
+  "note": "Documentation example; CLI flags and environment variables are authoritative. Freeze values before any run."
+}

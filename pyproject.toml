@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ledger-hide"
+version = "0.2.1"
+description = "LEDGER-H: behavior-calibrated hypothesis discrimination with reproducible financial-program baselines"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Research pilot contributors"}]
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+model = ["torch>=2.5", "transformers>=4.57,<5", "safetensors>=0.4", "sentencepiece>=0.2"]
+train = ["torch>=2.5", "transformers>=4.57,<5", "peft>=0.17", "safetensors>=0.4"]
+test = ["pytest>=8"]
+
+[project.scripts]
+hidepilot = "hidepilot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
